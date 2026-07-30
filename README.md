@@ -86,8 +86,8 @@ I am a Computer Science & Engineering undergraduate focused on full-stack web ar
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=likhithayepalagunta-19&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithayepalagunta-19&theme=dark&hide_border=true&layout=compact" />
+<img height="165" src="https://github-readme-stats-two-nu.vercel.app/api?username=likhithayepalagunta-19&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=likhithayepalagunta-19&theme=dark&hide_border=true&layout=compact" />
 
 </div>
 
