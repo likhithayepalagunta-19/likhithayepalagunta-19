@@ -1,9 +1,9 @@
-## Hi there 👋 I'm Likhitha Yepalagunta
+## Hi there, I'm Likhitha Yepalagunta
 
 <div align="center">
 
 # Likhitha Yepalagunta
-### Computer Science & Engineering Student | Full-Stack & Systems Engineer
+### Computer Science & Engineering Student | Full-Stack & ML Developer
 📍 **Hyderabad, Telangana, India**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/likhitha-yepalagunta-126a1a342)
@@ -13,15 +13,15 @@
 
 </div>
 
-### 🎯 About Me
-I am a Computer Science & Engineering undergraduate with a strong foundation in full-stack web architectures, systems-level logic, and relational databases. I specialize in building scalable web applications, distributed backend microservices, and AI-integrated systems designed to solve complex real-world operational problems.
+### About Me
+I am a Computer Science & Engineering undergraduate focused on full-stack web development, software engineering, and database systems. Currently expanding my skill set into Machine Learning and Data Science, I build scalable web architectures, full-stack tools, and data-driven applications to solve real-world problems.
 
-- 🎓 **Education:** B.Tech in CSE at Mahatma Gandhi Institute of Technology (MGIT) | **CGPA: 8.96**
-- 🏆 **Achievements:** 36-Hour National Finalist at Youth Speak Ideathon (IIIT Hyderabad), IIT Hyderabad Ideathon Finalist
+- **Education:** B.Tech in CSE at Mahatma Gandhi Institute of Technology (MGIT) | **CGPA: 8.96**
+- **Current Focus:** Full-Stack Web Development, Data Analytics & Visualization, Machine Learning & Data Science
 
 ---
 
-### 💻 Tech Stack & Tooling
+### Tech Stack & Tooling
 
 <div align="center">
 
@@ -31,47 +31,52 @@ I am a Computer Science & Engineering undergraduate with a strong foundation in 
 | **Frontend** | React.js, React Native, Tailwind CSS, HTML5, CSS3 |
 | **Backend** | Node.js, Express, Flask, Django, REST APIs, Microservices |
 | **Databases & Cloud** | PostgreSQL, Supabase, MySQL, SQLite, Firebase, Redis |
-| **Core Concepts** | Data Structures & Algorithms, Inter-Process Communication (IPC), System Architecture |
+| **Data Science & ML (Learning)** | Data Analytics, Data Visualization, Machine Learning Fundamentals, Pandas |
+| **Core Concepts** | Data Structures & Algorithms, Object-Oriented Programming |
 
 </div>
 
 ---
 
-### 🚀 Featured Engineering Projects
+### Featured Projects
 
-#### 🗓️ ChronoVision / 365 Days of History *(Full-Stack Interactive Analytics)*
+#### ChronoVision / 365 Days of History *(Full-Stack Interactive Analytics)*
 - **Tech Stack:** React.js, Node.js / Express, PostgreSQL, Chart.js / D3.js
 - Engineered an interactive full-stack web platform enabling users to query and explore historical events across centuries for any given calendar date.
-- Integrated interactive data visualization dashboards featuring dynamic bar charts and distribution graphs, modeling temporal historical patterns inspired by time-series history compilations.
+- Integrated interactive data visualization dashboards featuring dynamic bar charts and distribution graphs to analyze temporal historical patterns inspired by daily history compilations.
 
-#### 🏛️ CivicPulse *(AI-Powered Civic Issue Grievance SaaS)*
+#### CivicPulse *(AI-Powered Civic Issue Grievance SaaS)*
 - **Tech Stack:** React Native, Firebase, ML Classification, Leaflet Maps
-- Built a mobile-first B2G SaaS platform featuring auto-routing AI models for issue severity assessment and geo-tagged incident tracking.
-- Developed an immutable "Zero-Trust Closure Loop" restricting ticket dismissal without geotagged image verification from citizens, along with automated resource-batching clusters for low-priority queues.
+- Built a mobile-first B2G SaaS platform featuring automated issue classification models by type and severity, alongside geo-tagged incident tracking.
+- Developed a "Zero-Trust Closure Loop" requiring geotagged image verification matching from citizens before marking issues resolved, paired with automated resource-batching algorithms for low-severity queues.
 
-#### 🚜 Heavy-Link *(Infrastructure Asset Operating System)*
+#### Heavy-Link *(Infrastructure Asset Operating System)*
 - **Tech Stack:** Python, Flask, SQLite, BLE 5.0, Android
-- Designed a "Triple-Lock Protocol" asset rental tracking system eliminating operational revenue leakages across construction equipment logistics.
-- Implemented offline BLE handshake authentication for ignition control integrated with Sarathi-API credential verification and real-time multi-terminal state management.
+- Designed a "Triple-Lock Protocol" asset rental tracking ecosystem to eliminate operational revenue leakages across heavy equipment logistics.
+- Implemented offline BLE handshake authentication for physical ignition control integrated with Sarathi-API credential verification and multi-terminal state management.
 
-#### 👗 V.E.S.T.A. *(Multi-Tenant Sartorial OS & Enterprise ERP)*
+#### V.E.S.T.A. *(Multi-Tenant Sartorial OS & Enterprise ERP)*
 - **Tech Stack:** React.js, Flask Microservices, PostgreSQL (Supabase), JWT, Tailwind CSS
-- Cloud-native ERP platform built with microservices to track custom tailoring lifecycles across a 5-stage verified pipeline (Intake to Dispatch).
-- Built an Algorithmic Scheduling Engine utilizing unit-weight calculations to deliver zero-conflict workshop delivery forecasting.
+- Built a cloud-native ERP platform using microservices to track custom production lifecycles across a 5-stage verified pipeline from intake to dispatch.
+- Engineered an Algorithmic Scheduling Engine utilizing unit-weight computations to forecast zero-conflict production bandwidth.
 
-#### 🛡️ Guardian Anchor *(Real-Time Low-Level IPC Engine)*
-- **Tech Stack:** C Language, Unix Systems, IPC (Message Queues, Shared Memory, Semaphores)
-- Engineered a high-performance multi-process backend over Unix System V IPC primitives to ensure low-latency message streaming across isolated gateways.
-- Managed process synchronization using POSIX semaphores to maintain global shared memory state consistency without race conditions.
-
-#### 🎓 Vantage *(Campus Recruitment Platform)*
+#### Vantage *(Campus Recruitment Platform)*
 - **Tech Stack:** React.js, Flask, PostgreSQL, Redis, Pandas, JWT
-- Built an automated campus placement portal featuring a deterministic T-Sheet Ingestion Pipeline capable of parsing heterogeneous student records with a 99.3% accuracy rate.
-- Designed an eligibility evaluation engine capable of running student-drive matrices with sub-millisecond response rates backed by stateless JWT and Redis token revocation lists.
+- Co-engineered a full-stack campus recruitment portal featuring a deterministic T-Sheet Ingestion Pipeline that parsed 400+ student records with high accuracy.
+- Designed an eligibility evaluation engine evaluating student-drive matrices with sub-second response times backed by stateless JWT authentication and Redis revocation lists.
+
+---
+
+### Achievements, Ideathons & Engagements
+
+- **36-Hour National Finalist | Youth Speak Ideathon (2026):** Qualified through institutional selection rounds to compete in the intensive 36-hour national finals at IIIT Hyderabad.
+- **Finalist | IIT Hyderabad (IITH) Ideathon:** Presented technical product architectures and system logic to an expert jury at IIT Hyderabad.
+- **Team Competitor | HackSavvy 2026 Hackathon (MGIT):** Participated in a time-bound hackathon cycle to design and deploy functional web application prototypes under deadline constraints.
+- **Project Participant | KRUU GRASP 2026:** Collaborated on multidisciplinary project milestones focused on structured technical tracking and execution frameworks.
+- **National Delegate | Aptus Technologies (All India Career Summit):** Selected to represent undergraduate developers at a national scale, engaging with industry executives on modern software infrastructure strategies.
 
 ---
 
 <div align="center">
-  <sub>Built with passion for clean code, system architecture, and impactful software engineering.</sub>
+  <sub>Built with focus on software engineering, data analytics, and impactful applications.</sub>
 </div>
-
