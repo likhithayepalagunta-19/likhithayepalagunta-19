@@ -82,12 +82,13 @@ I am a Computer Science & Engineering undergraduate focused on full-stack web ar
 
 ---
 
-### GitHub Stats
+### Profile Overview
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-two-nu.vercel.app/api?username=likhithayepalagunta-19&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=likhithayepalagunta-19&theme=dark&hide_border=true&layout=compact" />
+![Engineering Focus](https://img.shields.io/badge/Specialization-Full--Stack_%26_Machine_Learning-0077B5?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Building_%26_Open_to_Collaborations-38B2AC?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=likhithayepalagunta-19&style=for-the-badge&color=2D3748)
 
 </div>
 
