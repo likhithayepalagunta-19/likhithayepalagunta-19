@@ -17,6 +17,7 @@
 I am a Computer Science & Engineering undergraduate focused on full-stack web development, software engineering, and database systems. Currently expanding my skill set into Machine Learning and Data Science, I build scalable web architectures, full-stack tools, and data-driven applications to solve real-world problems.
 
 - **Education:** B.Tech in CSE at Mahatma Gandhi Institute of Technology (MGIT) | **CGPA: 8.96**
+- **Leadership & Community:** Active Member at E-Cell MGIT (IdeaIncubator Club)
 - **Current Focus:** Full-Stack Web Development, Data Analytics & Visualization, Machine Learning & Data Science
 
 ---
