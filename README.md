@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="./about_me.png" alt="Likhitha Yepalagunta Header Banner" width="100%" />
-</div>
-<br>
-<div align="center">
 
 # Likhitha Yepalagunta
 ### Computer Science & Engineering Student | Full-Stack & ML Developer
@@ -12,7 +8,11 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:likhitha.yepalagunta@gmail.com)
 
 </div>
-
+<br>
+<div align="center">
+  <img src="./about_me.png" alt="Likhitha Yepalagunta Header Banner" width="100%" />
+</div>
+<br>
 ---
 
 ### About Me
