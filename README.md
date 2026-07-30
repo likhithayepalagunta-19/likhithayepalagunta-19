@@ -11,17 +11,17 @@
 
 ---
 
-### 💡 About Me
+### About Me
 
 I am a Computer Science & Engineering undergraduate focused on full-stack web architectures, software engineering, and database systems. Currently expanding my skill set into Machine Learning and Data Science, I build scalable web applications, distributed backend tools, and data-driven solutions to solve real-world problems.
 
-- 🎓 **Education:** B.Tech in CSE at Mahatma Gandhi Institute of Technology (MGIT) | **CGPA: 8.96**
-- 🤝 **Leadership & Community:** Active Member at E-Cell MGIT (IdeaIncubator Club)
-- 🚀 **Current Focus:** Full-Stack Web Architecture, Interactive Data Visualization, ML Frameworks
+- **Education:** B.Tech in CSE at Mahatma Gandhi Institute of Technology (MGIT) | **CGPA: 8.96**
+- **Leadership & Community:** Active Member at E-Cell MGIT (IdeaIncubator Club)
+- **Current Focus:** Full-Stack Web Architecture, Interactive Data Visualization, ML Frameworks
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+### Tech Stack & Tooling
 
 <div align="center">
 
@@ -37,52 +37,52 @@ I am a Computer Science & Engineering undergraduate focused on full-stack web ar
 
 ---
 
-### 💻 Featured Projects
+### Featured Projects
 
-#### 🗓️ OnThisDate *(Full-Stack Interactive Analytics)*
+#### OnThisDate *(Full-Stack Interactive Analytics)*
 > **Tech Stack:** `React.js` • `Node.js` • `Express` • `PostgreSQL` • `Chart.js` • `D3.js`
 - Engineered an interactive full-stack web platform enabling users to query and explore historical events across centuries for any given calendar date.
 - Integrated interactive data visualization dashboards featuring dynamic bar charts and distribution graphs to analyze temporal historical patterns inspired by daily history compilations.
 
-#### 🏛️ CivicPulse *(AI-Powered Civic Issue Grievance SaaS)*
+#### CivicPulse *(AI-Powered Civic Issue Grievance SaaS)*
 > **Tech Stack:** `React Native` • `Firebase` • `ML Classification` • `Leaflet Maps`
 - Built a mobile-first B2G SaaS platform featuring automated issue classification models by type and severity, alongside geo-tagged incident tracking.
 - Developed a **"Zero-Trust Closure Loop"** requiring geotagged image verification matching from citizens before marking issues resolved, paired with automated resource-batching algorithms for low-severity queues.
 
-#### 👗 V.E.S.T.A. *(Multi-Tenant Sartorial OS & Enterprise ERP)*
+#### V.E.S.T.A. *(Multi-Tenant Sartorial OS & Enterprise ERP)*
 > **Tech Stack:** `React.js` • `Flask Microservices` • `PostgreSQL (Supabase)` • `JWT` • `Tailwind CSS`
 - Built a cloud-native ERP platform using microservices to track custom production lifecycles across a 5-stage verified pipeline from intake to dispatch.
 - Engineered an Algorithmic Scheduling Engine utilizing unit-weight computations to forecast zero-conflict production bandwidth.
 
-#### 🚜 Heavy-Link *(Infrastructure Asset Operating System)*
+#### Heavy-Link *(Infrastructure Asset Operating System)*
 > **Tech Stack:** `Python` • `Flask` • `SQLite` • `BLE 5.0` • `Android`
 - Designed a **"Triple-Lock Protocol"** asset rental tracking ecosystem to eliminate operational revenue leakages across heavy equipment logistics.
 - Implemented offline BLE handshake authentication for physical ignition control integrated with Sarathi-API credential verification and multi-terminal state management.
 
-#### 🛡️ ImpactTrace *(Harm-Focused Misinformation Risk Analysis OS)*
+#### ImpactTrace *(Harm-Focused Misinformation Risk Analysis OS)*
 > **Tech Stack:** `Next.js (App Router)` • `Tailwind CSS` • `PostgreSQL` • `Prisma ORM` • `Recharts`
 - Engineered a reasoning-based AI web application shifting digital safety paradigm from static binary fact-checking to dynamic behavioral impact and harm assessment.
 - Developed an interactive researcher dashboard computing a real-time numeric **Harm Index (0–100)** based on emotional volatility, incitement parameters, and domain risk.
 - Implemented type-safe database pipelines via Prisma ORM and serverless API routes for real-time risk data visualizations and historical trend monitoring.
 
-#### 🎓 Vantage *(Campus Recruitment Platform)*
+#### Vantage *(Campus Recruitment Platform)*
 > **Tech Stack:** `React.js` • `Flask` • `PostgreSQL` • `Redis` • `Pandas` • `JWT`
 - Co-engineered a full-stack campus recruitment portal featuring a deterministic T-Sheet Ingestion Pipeline that parsed 400+ student records with high accuracy.
 - Designed an eligibility evaluation engine evaluating student-drive matrices with sub-second response times backed by stateless JWT authentication and Redis revocation lists.
 
 ---
 
-### 🏆 Achievements, Ideathons & Leadership
+### Achievements, Ideathons & Leadership
 
-- 🏅 **36-Hour National Finalist | Youth Speak Ideathon (2026):** Qualified through institutional selection rounds to compete in the intensive 36-hour national finals at IIIT Hyderabad.
-- 👑 **Team Lead | KRUU GRASP 2026:** Led a multidisciplinary project team through technical milestones, execution tracking, and research frameworks.
-- 💡 **Finalist | IIT Hyderabad (IITH) Ideathon:** Presented technical product architectures and system logic to an expert jury at IIT Hyderabad.
-- ⚡ **Team Competitor | HackSavvy 2026 Hackathon (MGIT):** Participated in a time-bound hackathon cycle to design and deploy functional web application prototypes under deadline constraints.
-- 💼 **National Delegate | Aptus Technologies (All India Career Summit):** Selected to represent undergraduate developers at a national scale, engaging with industry executives on modern software infrastructure strategies.
+- **36-Hour National Finalist | Youth Speak Ideathon (2026):** Qualified through institutional selection rounds to compete in the intensive 36-hour national finals at IIIT Hyderabad.
+- **Team Lead | KRUU GRASP 2026:** Led a multidisciplinary project team through technical milestones, execution tracking, and research frameworks.
+- **Finalist | IIT Hyderabad (IITH) Ideathon:** Presented technical product architectures and system logic to an expert jury at IIT Hyderabad.
+- **Team Competitor | HackSavvy 2026 Hackathon (MGIT):** Participated in a time-bound hackathon cycle to design and deploy functional web application prototypes under deadline constraints.
+- **National Delegate | Aptus Technologies (All India Career Summit):** Selected to represent undergraduate developers at a national scale, engaging with industry executives on modern software infrastructure strategies.
 
 ---
 
-### 📈 GitHub Stats
+### GitHub Stats
 
 <div align="center">
 
