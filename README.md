@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./about_me.png" alt="Likhitha Yepalagunta Header Banner" width="100%" />
+</div>
+<br>
+<div align="center">
 
 # Likhitha Yepalagunta
 ### Computer Science & Engineering Student | Full-Stack & ML Developer
