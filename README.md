@@ -2,7 +2,7 @@
 <div align="center">
 
 # Likhitha Yepalagunta
-### Computer Science & Engineering Student | Full-Stack & ML Developer
+### CSE Undergraduate | Applied ML & AI Systems | Backend Engineering
 
 📍 **Hyderabad, Telangana, India**
 
@@ -26,7 +26,7 @@
 
 I'm a Computer Science & Engineering undergraduate at Mahatma Gandhi Institute of Technology (MGIT), Hyderabad, with a **9.02 CGPA**.
 
-I'm passionate about building machine learning systems, data pipelines, backend services, and full-stack applications. My work focuses on developing reliable engineering solutions using Python, modern ML techniques, and scalable backend technologies.
+**Technical Focus:** Predictive Maintenance · Explainable AI · Statistical ML · LLM Evaluation · Data Pipelines · Backend Systems
 
 I'm also a co-author of an accepted IEEE research paper, with experience in predictive maintenance, explainable AI, ML evaluation, and deterministic data processing.
 
@@ -38,36 +38,56 @@ I'm also a co-author of an accepted IEEE research paper, with experience in pred
 
 ---
 
+## Tech Stack & Tooling
 
-## Tech Stack & Technical Skills
+<div align="center">
 
-### Programming
+### Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
-### Data Science & Machine Learning
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
+### Frontend Development
 
-**Concepts:** Feature Engineering, Predictive Modeling, Explainable AI, Quantile Regression, Conformal Prediction, Model Evaluation.
+![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### AI & LLM Evaluation
-**Models & Tools:** GPT-4o, Claude, Llama
+### Backend Development
 
-**Focus:** LLM Evaluation, Benchmarking, Accuracy Analysis.
-
-### Backend & Data Systems
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-### Tools & Development
+### Databases & Cloud
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+### Data Science & Machine Learning
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
+
+**Specializations:** Explainable AI, Quantile Regression, Conformal Prediction, LLM Evaluation & Benchmarking.
+
+### Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+
+</div>
 
 ---
 
