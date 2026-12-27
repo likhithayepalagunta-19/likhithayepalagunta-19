@@ -15,7 +15,7 @@
 <br>
 
 <div align="center">
-  <img src="./github_intro.png" alt="Likhitha Yepalagunta Header Banner" width="100%" />
+  <img src=""C:\Users\likhi\Downloads\github_intro.png"" alt="Likhitha Yepalagunta Header Banner" width="100%" />
 </div>
 
 <br>
