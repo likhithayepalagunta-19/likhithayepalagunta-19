@@ -150,10 +150,10 @@ I'm also a co-author of an accepted IEEE research paper, with experience in pred
 ## Achievements & Recognition
 
 - 🥇 **First Runner-Up – Bharat TechFusion 2K26:** National-level 36-hour hackathon at KG Reddy College of Engineering & Technology.
-- 🌍 **27th Place among 500+ teams – AI Innovation Hackathon 2026:** International hackathon organized by Women in AI Research, Innovation & Entrepreneurship.
+- 📄 **IEEE Research:** Co-authored an accepted research paper at IEEE SPAC 2026.
 - 🏆 **36-Hour National Finalist – Youth Speak Ideathon 2026:** Advanced from MGIT institutional selection to national finals at IIIT Hyderabad.
 - 🏅 **Finalist – IIT Hyderabad Ideathon.**
-- 📄 **IEEE Research:** Co-authored an accepted research paper at IEEE SPAC 2026.
+- 🌍 **27th Place among 500+ teams – AI Innovation Hackathon 2026:** International hackathon organized by Women in AI Research, Innovation & Entrepreneurship.
 - 🎓 **Academic Excellence:** 9.02 CGPA in B.Tech CSE, 96.3% in Intermediate.
 
 ---
